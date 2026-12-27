@@ -8,7 +8,10 @@ A web app to create a resume by filling in your details.
 - Resume template page
 
 ## Tech Stack
-PHP, MySQL, Bootstrap, HTML, CSS
+- Frontend: HTML5, CSS3, Bootstrap
+- Backend: PHP
+- Database: MySQL (SQL)
+- Tools: XAMPP, phpMyAdmin, Git, GitHub
 
 ## How to Run
 1. Install XAMPP and start Apache and MySQL.
